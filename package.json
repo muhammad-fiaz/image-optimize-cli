@@ -6,7 +6,7 @@
   "module": "src/index.js",
   "types": "src/index.d.ts",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepublishOnly": "npm run build",
     "format": "prettier --write src/",
     "lint": "eslint 'src/**/*.{js,jsx,ts,tsx,vue}' --fix"
@@ -36,7 +36,6 @@
     "vue-tsc": "^2.0.28",
     "prettier": "^3.3.3"
   },
-
   "exports": {
     ".": "./src/index.js",
     "./react": "./src/react/index.js",
